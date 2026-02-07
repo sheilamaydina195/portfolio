@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheila Maydina | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Sheila Maydina Cahya Putri</h1>
+  <p>Data Analytics | Business Intelligence | System Analyst</p>
+
+  <nav class="nav">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#mini-projects">Mini Projects</a>
+    <a href="#projects">Projects</a>
+  </nav>
+
+  <button class="mode-btn" onclick="toggleMode()">🌙</button>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="about-section anchor">
+  <img src="images/profile.jpeg" alt="Profile">
+  <div class="about-text">
+    <h1>👩‍💻 About Me</h1>
+    <p>Saya merupakan mahasiswa Sistem Informasi dengan fokus pada Data Analytics, Business Intelligence, 
+dan System Analysis. Proyek ini saya kembangkan sebagai implementasi end-to-end pengolahan data, 
+mulai dari proses ETL, perancangan data warehouse, hingga pembuatan dashboard interaktif untuk 
+mendukung pengambilan keputusan bisnis berbasis data.</p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="anchor">
+  <h2 class="section-title">🎓 Education</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>🏫 Universitas Negeri Surabaya</h3>
+      <p>Sistem Informasi – Manajemen Sistem Informasi</p>
+      <p>📅 2023 – Sekarang</p>
+      <p>⭐ IPK: <strong>3.70 / 4.00</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="anchor">
+<h2 class="section-title">🛠 Skills & Tools</h2>
+<div class="kpi-grid">
+<div class="kpi">SQL</div>
+<div class="kpi">Tableau</div>
+<div class="kpi">PostgreSQL</div>
+<div class="kpi">ETL</div>
+<div class="kpi">UML</div>
+<div class="kpi">System Analysis</div>
+<div class="kpi">Web Development</div>
+<div class="kpi">IT Risk</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="anchor">
+<h2 class="section-title">💼 Experience</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🧪 Quality Assurance Intern</h3>
+<p>🏭 PT Rachmat Perdana Adhimetal</p>
+<p>📅 Sep 2025 – Nov 2025</p>
+<p>📊 Analisis data QC & otomatisasi workflow</p>
+</div>
+
+<div class="card">
+<h3>📈 Data Analyst & BI Bootcamp</h3>
+<p>🎓 Celerates</p>
+<p>📅 Sep 2025 – Des 2025</p>
+<p>🛠 ETL, Data Warehouse, Data Mart, Tableau</p>
+</div>
+
+<div class="card">
+<h3>👩‍💼 Kepala Departemen Minat & Bakat</h3>
+<p>🏫 Himpunan Mahasiswa Sistem Informasi</p>
+<p>📅 2025 – 2026</p>
+<p>📋 Koordinasi event & leadership tim</p>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="anchor">
+<h2 class="section-title">📜 Certificates</h2>
+<div class="certificate-grid">
+
+<div class="certificate-card" onclick="openCert('certificates/bootcamp.pdf')">
+<img src="images/bootcamp-preview.jpg" alt="Bootcamp Certificate">
+<div class="certificate-content">
+<h3>Data Analyst & BI Bootcamp</h3>
+<p>Celerates – 2025</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- POPUP -->
+<div class="popup-overlay" id="certPopup">
+<div class="popup-content">
+<button class="popup-close" onclick="closeCert()">Close</button>
+<iframe id="certFrame"></iframe>
+</div>
+</div>
+
+<!-- MINI PROJECTS -->
+<section id="mini-projects" class="anchor">
+<h2 class="section-title">🧪 Mini Projects & Case Studies</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🏨 Hotel Reservation System</h3>
+<p>🗄 Database & ERD Design</p>
+<p>📐 Normalisasi 3NF, MySQL</p>
+</div>
+
+<div class="card">
+<h3>⚠ IT Risk Management</h3>
+<p>📊 COBIT 2019 APO12</p>
+<p>🧠 Risk analysis & mitigation</p>
+</div>
+
+<div class="card">
+<h3>🏭 ERP Sales & Marketing Analysis</h3>
+<p>📑 Enterprise Architect + UML</p>
+<p>🔄 Business process modeling</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="anchor">
+<h2 class="section-title">🚀 Featured Projects</h2>
+<div class="grid">
+<a class="card" href="projects/data.html">📊 Data Analytics Dashboard</a>
+<a class="card" href="projects/gwk.html">🌐 GWK Website</a>
+<a class="card" href="projects/erp.html">🏗 ERP System Analysis</a>
+</div>
+</section>
+
+<footer class="site-footer">
+© 2026 Sheila Maydina Cahya Putri
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
